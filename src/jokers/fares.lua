@@ -36,13 +36,18 @@ SMODS.Joker { --MetroCard
 SMODS.Joker { --Unlimited MetroCard
     key = 'unlim_metrocard',
     loc_txt = {
-        name = 'Unlimited MetroCard'
+        name = 'Unlimited MetroCard',
+        text = { 'Gains {X:mult, C:white}+#1#{} mult each time a Route card is triggered',
+            '{C:inactive}Currently {X:mult, C:white}#2#{} mult{}' }
     },
     atlas = 'CustomJokers',
     pos = { x = 0, y = 0 },
-    rarity = 2,
-    cost = 5,
-    config = { extra = {} }
+    rarity = 1,
+    cost = 3,
+    config = { extra = { change = 0.3, Xmult = 1 } },
+    loc_vars = function(self, info_queue, card)
+        return { vars = card.ability.extra.change, card.ability.extra.Xmult }
+    end
 }
 
 SMODS.Joker {

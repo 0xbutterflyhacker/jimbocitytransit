@@ -110,3 +110,38 @@ SMODS.Joker { --3 (Broadway-7th Ave Exp)
         end
     end
 }
+
+SMODS.Joker { --4 (Lexington Ave Exp)
+    key = 'four',
+    loc_txt = {
+        name = '4'
+    },
+    atlas = 'CustomJokersA',
+    pos = { x = 0, y = 0 },
+    rarity = 1,
+    cost = 3
+}
+SMODS.Joker { --5 (Lexington Ave Exp)
+    key = 'five',
+    loc_txt = {
+        name = '5',
+        text = { '{C:chips}+#1#{} Chips for every 2 or 5 scored' }
+    },
+    atlas = 'CustomJokersA',
+    pos = { x = 0, y = 0 },
+    rarity = 1,
+    cost = 3,
+    config = { extra = { chips = 18, jbc_type = 'route' } },
+    loc_vars = function(self, info_queue, card)
+        return { vars = { card.ability.extra.chips } }
+    end,
+
+    calculate = function(self, card, context)
+        if context.individual
+            and context.cardarea == G.play then
+            if context.other_card:get_id() == 2 or context.other_card:get_id() == 5 then
+                return { chips = card.ability.extra.chips }
+            end
+        end
+    end
+}
