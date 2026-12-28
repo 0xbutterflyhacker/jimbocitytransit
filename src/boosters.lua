@@ -5,7 +5,7 @@ SMODS.Atlas({
     py = 95,
     atlas_table = "ASSET_ATLAS"
 })
-route_pool = { 'one', 'two', 'three', 'n', 'q', 'r', 'w' }
+route_pool = { 'one', 'two', 'three', 'n', 'q', 'r', 'w', 'a', 'c' }
 SMODS.Booster { -- Normal Route Booster (3 choose 1)
     key = 'route_booster_n',
     loc_txt = {

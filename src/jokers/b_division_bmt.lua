@@ -10,7 +10,7 @@ SMODS.Joker { --N (Broadway Exp)
     key = 'n',
     loc_txt = {
         name = 'N',
-        text = { '{C:mult}+#1# {}Mult and {C:money}+$#2# {}for each {C:Diamonds}Diamond {}card played' }
+        text = { '{C:mult}+#1# {}Mult and {C:money}+$#2# {}for each {C:Diamonds}Diamond {}card scored' }
     },
     atlas = 'CustomJokersB1',
     pos = { x = 0, y = 0 },
@@ -25,7 +25,7 @@ SMODS.Joker { --N (Broadway Exp)
         if context.individual
             and context.cardarea == G.play
             and context.other_card:is_suit(card.ability.extra.suit) then
-            if #SMODS.find_card('jctransit_stillwell_ave') == 1 then
+            if #SMODS.find_card('j_jctransit_stillwell_ave', false) == 1 then
                 return {
                     mult = card.ability.extra.mult * 2,
                     dollars = card.ability.extra.dollars * 2
@@ -43,7 +43,7 @@ SMODS.Joker { --Q (Broadway Exp)
     key = 'q',
     loc_txt = {
         name = 'Q',
-        text = { '{C:mult}+#1# {}Mult and {C:money}+$#2# {}for each {C:Diamonds}Diamond {}card played' }
+        text = { '{C:mult}+#1# {}Mult and {C:money}+$#2# {}for each {C:Diamonds}Diamond {}card scored' }
     },
     atlas = 'CustomJokersB1',
     pos = { x = 0, y = 0 },
@@ -58,7 +58,7 @@ SMODS.Joker { --Q (Broadway Exp)
         if context.individual
             and context.cardarea == G.play
             and context.other_card:is_suit(card.ability.extra.suit) then
-            if #SMODS.find_card('jctransit_stillwell_ave') == 1 then
+            if #SMODS.find_card('j_jctransit_stillwell_ave', false) == 1 then
                 return {
                     mult = card.ability.extra.mult * 2,
                     dollars = card.ability.extra.dollars * 2
@@ -76,7 +76,7 @@ SMODS.Joker { --R (Broadway Lcl)
     key = 'r',
     loc_txt = {
         name = 'R',
-        text = { '{C:mult}+#1# {}Mult and {C:money}+$#2# {}for each {C:Diamonds}Diamond {}card played' }
+        text = { '{C:mult}+#1# {}Mult and {C:money}+$#2# {}for each {C:Diamonds}Diamond {}card scored' }
     },
     atlas = 'CustomJokersB1',
     pos = { x = 0, y = 0 },
@@ -102,7 +102,7 @@ SMODS.Joker { --W (Broadway Lcl)
     key = 'w',
     loc_txt = {
         name = 'W',
-        text = { '{C:mult}+#1# {}Mult and {C:money}+$#2# {}for each {C:Diamonds}Diamond {}card played' }
+        text = { '{C:mult}+#1# {}Mult and {C:money}+$#2# {}for each {C:Diamonds}Diamond {}card scored' }
     },
     atlas = 'CustomJokersB1',
     pos = { x = 0, y = 0 },
@@ -129,7 +129,7 @@ SMODS.Joker { -- J (Nassau Lcl)
     key = 'j',
     loc_txt = {
         name = 'J',
-        text = { 'Each played face card gains {C:mult}+#1# {}Mult' }
+        text = { 'Each scored face card gains {C:mult}+#1# {}Mult' }
     },
     atlas = 'CustomJokersB1',
     pos = { x = 0, y = 0 },
@@ -163,7 +163,7 @@ SMODS.Joker { -- Z (Nassau Skip-Stop)
     key = 'z',
     loc_txt = {
         name = "Z",
-        text = { 'Each played Jack gains {C:chips}+#1# {} chips',
+        text = { 'Each scored Jack gains {C:chips}+#1# {} chips',
             '{X:mult,C:white}x1.5{} effect to J',
             '{C:inactive}(Debuffed if J is not present){}' }
     },
@@ -181,7 +181,7 @@ SMODS.Joker { -- Z (Nassau Skip-Stop)
             if #SMODS.find_card('jctransit_j') == 0 then
                 self.debuff = true
             else
-                self.debuff = true
+                self.debuff = false
             end
         end
         if context.individual

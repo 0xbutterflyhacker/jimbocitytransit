@@ -10,7 +10,7 @@ SMODS.Joker { --1 (Broadway-7th Ave Lcl)
     key = 'one',
     loc_txt = {
         name = '1',
-        text = { '{C:mult}+#3# {}Mult for every {C:Hearts}Heart {}card played',
+        text = { '{C:mult}+#3# {}Mult for every {C:Hearts}Heart {}card scored',
             '{C:green}#1# {}in {C:green}#2# {}chance to start skip-stop service' }
     },
     atlas = 'CustomJokersA',
@@ -52,7 +52,7 @@ SMODS.Joker { --2 (Broadway-7th Ave Exp)
     key = 'two',
     loc_txt = {
         name = '2',
-        text = { '{C:mult}+#1# {}Mult for every {C:Hearts}Heart {}card played',
+        text = { '{C:mult}+#1# {}Mult for every {C:Hearts}Heart {}card scored',
             '{C:chips}+#2# {}Chips for every 2 or 5 played' }
     },
     atlas = 'CustomJokersA',
@@ -82,7 +82,7 @@ SMODS.Joker { --3 (Broadway-7th Ave Exp)
     key = 'three',
     loc_txt = {
         name = '3',
-        text = { '{C:mult}+#1# {}Mult for every {C:Hearts}Heart {}card played', '{X:mult,C:white}x#2#{} Mult if played had has', 'at most 3 cards' }
+        text = { '{C:mult}+#1# {}Mult for every {C:Hearts}Heart {}card scored', '{X:mult,C:white}x#2#{} Mult if played had has', 'at most 3 cards' }
     },
     atlas = 'CustomJokersA',
     pos = { x = 0, y = 0 },

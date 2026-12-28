@@ -14,8 +14,8 @@ SMODS.Joker { -- Coney Island - Stillwell Ave
     },
     atlas = 'CustomJokersC',
     pos = { x = 0, y = 0 },
-    rarity = 1,
-    cost = 3,
+    rarity = 3,
+    cost = 5,
     config = { extra = { jbc_type = 'station' } }
 }
 
@@ -27,7 +27,7 @@ SMODS.Joker {
     },
     atlas = 'CustomJokersC',
     pos = { x = 0, y = 0 },
-    rarity = 1,
-    cost = 3,
+    rarity = 3,
+    cost = 5,
     config = { extra = { jbc_type = 'station' } }
 }

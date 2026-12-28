@@ -15,7 +15,7 @@ SMODS.Joker { --MetroCard
     atlas = 'CustomJokers',
     pos = { x = 0, y = 0 },
     rarity = 1,
-    cost = 4,
+    cost = 3,
     config = { extra = { mult = 2 } },
     loc_vars = function(self, info_queue, card)
         return { vars = { card.ability.extra.mult } }
